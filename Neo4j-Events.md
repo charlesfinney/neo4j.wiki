@@ -24,7 +24,10 @@ Early Bird Pricing $220 Ends on May 20, 2018
 ***
 ![sprints](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/design_thinking_sprints.png)  
 ***
-![data hungry](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/graphs_are_datahungry.png)
+![data hungry](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/graphs_are_datahungry.png)  
+***
+![data hungry](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/summary.png)  
+***
 
 ## investigate
 NoSQL monero connection Mathias Wien mitte conversation 2016?  
