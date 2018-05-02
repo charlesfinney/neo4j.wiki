@@ -1,4 +1,4 @@
-# Getting started with Neo4j !
+# Getting started with Neo4j and Cypher!
 
 
 [Neo4j Developer](https://neo4j.com/developer/get-started/)
