@@ -13,8 +13,19 @@ Early Bird Pricing $220 Ends on May 20, 2018
 * Pneumatoken whitepaper
 * use similar graph layout for PneumaCoin projects
 ![](neo4j/docs/site_images/InQtel_Graph_Peumatoken.png)
-![PneumaToken structure similar to InQtel](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/InQtel_Graph_Peumatoken.png)
+![PneumaToken structure similar to InQtel](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/InQtel_Graph_Peumatoken.png)  
   
+
+![network value](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/Network_value.png)  
+  
+
+***
+![](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/connecting_innovators.png)  
+***
+![sprints](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/design_thinking_sprints.png)  
+***
+![data hungry](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/graphs_are_datahungry.png)
+
 ## investigate
 NoSQL monero connection Mathias Wien mitte conversation 2016?  
  
