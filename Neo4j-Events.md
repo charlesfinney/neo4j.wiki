@@ -6,3 +6,10 @@ The Connected Data Revolution in Credit Risk Management
 # GraphConnect New York City 2018  
 Starts on Thu, Sep 20, 2018 9:00 AM EDT
 Early Bird Pricing $220 Ends on May 20, 2018  
+  
+## Prerequisites:  
+* Pneumatoken website
+* neo4j certification
+* Pneumatoken whitepaper
+![PneumaToken structure similar to InQtel](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/InQtel_Graph_Tour_San_Francisco_Keynote.png)
+https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/InQtel_Graph_Tour_San_Francisco_Keynote.png
