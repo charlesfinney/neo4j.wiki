@@ -14,4 +14,3 @@ Early Bird Pricing $220 Ends on May 20, 2018
 * use similar graph layout for PneumaCoin projects
 ![](neo4j/docs/site_images/InQtel_Graph_Peumatoken.png)
 ![PneumaToken structure similar to InQtel](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/InQtel_Graph_Peumatoken.png)
-https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/InQtel_Graph_Peumatoken.png
