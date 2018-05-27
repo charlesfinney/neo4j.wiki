@@ -59,3 +59,16 @@ and
 `dbms.connector.http.listen_address = 172.16.16.155:7474`  
   
 ![config IP addresses](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/Installing_Neo4j_on_Ubuntu_adding_IP_addresses.png)
+  
+#### Step 10
+After exiting and saving you edited config file, restart your neo4j service using;  
+  
+`sudo service neo4j restart`  
+  
+#### Step 11
+Now you can access neo4j using below URL  
+  
+`http://your.ip.number.here:7474/browser/`  
+  
+
+  
