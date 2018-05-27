@@ -58,3 +58,4 @@ Now uncomment and edit the following lines to reflect your IP address;
 and  
 `dbms.connector.http.listen_address = 172.16.16.155:7474`  
   
+![config IP addresses](https://github.com/charlesfinney/neo4j/blob/master/docs/site_images/Installing_Neo4j_on_Ubuntu_adding_IP_addresses.png)
