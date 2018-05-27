@@ -52,5 +52,9 @@ To access neo4j using IP address please, open neo4j config file using;
 \* obviously you can substitute nano for you specific editor  
   
 #### Step 9
-
-
+Now uncomment and edit the following lines to reflect your IP address;  
+  
+`dbms.connector.bolt.listen_address = 0.0.0.0:7687`  
+and  
+`dbms.connector.http.listen_address = 172.16.16.155:7474`  
+  
