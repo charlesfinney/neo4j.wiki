@@ -31,5 +31,26 @@ and again this command will update all dependencies;
 `sudo apt-get update`  
   
 #### Step 5
-there are two neo4j versions available: community a free version,and enterprise a paid version.
+there are two neo4j versions available: community a free version, and enterprise a paid version.
+To install community edition;  
+  
+`sudo apt-get install neo4j`  
+    
+#### Step 6  
+After completing installation process restart your neo4j service using;  
+  
+`sudo service neo4j restart`  
+  
+#### Step 7
+Now access neo4j locally using below URL
+  
+[`http://localhost:7474/browser/`](http://localhost:7474/browser/)
+#### Step 8
+To access neo4j using IP address please, open neo4j config file using;
+
+`sudo nano /etc/neo4j/neo4j.conf`  
+\* obviously you can substitute nano for you specific editor  
+  
+#### Step 9
+
 
