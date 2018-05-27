@@ -21,4 +21,15 @@ then continue with;
 `echo 'deb http://debian.neo4j.org/repo stable/' >/tmp/neo4j.list`  
   
 #### Step 3
+then lets get a listing of versions and sources;
   
+`sudo mv /tmp/neo4j.list /etc/apt/sources.list.d`  
+    
+#### Step 4
+and again this command will update all dependencies;  
+  
+`sudo apt-get update`  
+  
+#### Step 5
+there are two neo4j versions available: community a free version,and enterprise a paid version.
+
