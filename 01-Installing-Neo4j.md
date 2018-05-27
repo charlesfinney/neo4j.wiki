@@ -1,4 +1,6 @@
 # Installing Neo4j on Ubuntu - Step by Step guide
+https://medium.com/@Jessicawlm/installing-neo4j-on-ubuntu-14-04-step-by-step-guide-ed943ec16c56  
+https://datawookie.netlify.com/blog/2016/09/installing-neo4j-on-ubuntu-16.04/  
 #### A. Before we install neo4j you should check java is installed in your system using;  
 `java -showversion`  
 #### B. If you have java skip to [Step 1](#step-1) is not installed on your system then install java using;  
