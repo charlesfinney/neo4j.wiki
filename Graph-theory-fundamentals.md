@@ -1,4 +1,4 @@
-# Graph theory fundamentals
+
 
 ## GRAPH THEORY AWESOMENESS
 
